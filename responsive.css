@@ -1,0 +1,300 @@
+@media screen and (max-width: 1450px) {
+  h1 {
+    font-size: 80px;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  h1 {
+    font-size: 70px;
+  }
+
+  .mind {
+    flex-direction: column;
+  }
+
+  .main-iit {
+    flex-direction: column;
+  }
+
+  .man img {
+    width: 100%;
+  }
+
+  .identity .design a {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 1150px) {
+  .main-sec-about {
+    flex-direction: column;
+  }
+
+  .order-reverse {
+    flex-direction: column-reverse;
+  }
+
+  .section {
+    flex-direction: column;
+  }
+
+  .about-right,
+  .about-left {
+    width: 100%;
+  }
+
+  .section .left,
+  .section .right {
+    width: 100%;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 80px;
+  }
+
+  .right h4 {
+    font-size: 1.4rem;
+    background-color: #f1f1f1;
+  }
+
+  .bottom .menu {
+    display: none;
+  }
+
+  .identity {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .icon {
+    display: block;
+  }
+
+  .bottom .logo {
+    height: 80px;
+    width: 180px;
+  }
+
+  .man img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .form-sec img {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .form {
+    width: 100%;
+    max-width: 450px;
+  }
+
+  .width {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap-reverse;
+    text-align: center;
+  }
+
+  .form-box {
+    grid-template-columns: 1fr;
+  }
+  .form-box .form-img {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  h1 {
+    font-size: 70px;
+  }
+
+  .portforio img {
+    max-width: 300px;
+  }
+
+  .clint-2 {
+    flex-direction: column;
+    object-fit: cover;
+    max-width: 300px;
+  }
+
+  .footer .footer-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sec-1 {
+    flex-direction: column;
+  }
+
+  .testi-box {
+    flex-direction: column;
+  }
+
+  .testi-item {
+    grid-template-columns: 1fr;
+    text-align: center;
+    align-items: center;
+  }
+
+  .testi-item img {
+    margin: 0 auto;
+  }
+
+  .client-logo img {
+    max-width: 200px;
+  }
+
+  .ml h2 {
+    font-size: 37px;
+  }
+
+  .features-1 p {
+    font-size: 21px;
+  }
+
+  .left3 img {
+    width: 100%;
+    max-width: 900px;
+  }
+
+  .sec-left1 .left3,
+  .sec-left1 .right2,
+  .feature-2 .feature-3,
+  .feature-2 .img2 {
+    width: 100%;
+  }
+
+  .form-sec {
+    width: 100%;
+  }
+
+  .form {
+    width: 100%;
+  }
+
+  .form-sec {
+    justify-content: center;
+  }
+
+  .form-sec .form-img {
+    width: 100%;
+  }
+
+  .form-sec.form {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 55px;
+  }
+
+  .identity {
+    grid-template-columns: 1fr;
+  }
+
+  .portforio img {
+    max-width: 250px;
+  }
+
+  .footer .footer-box {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .h2-title {
+    font-size: 30px;
+  }
+
+  .btn {
+    padding: 20px 35px;
+  }
+
+  .h3-title {
+    font-size: 30px;
+  }
+
+  .ml {
+    max-width: 300px;
+  }
+
+  .ml h2 {
+    font-size: 30px;
+  }
+
+  .features-1 p {
+    font-size: 18px;
+  }
+
+  .mind h2 {
+    font-size: 25px;
+  }
+
+  .name,
+  .email-phn {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin: 0 auto;
+  }
+  .form-group {
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  h1 {
+    font-size: 45px;
+  }
+
+  .portforio img {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .man img {
+    height: 320px;
+  }
+
+  .h2-title {
+    font-size: 25px;
+  }
+
+  .top ul {
+    row-gap: 5px;
+  }
+
+  .btn {
+    padding: 16px 25px;
+  }
+
+  .h3-title {
+    font-size: 25px;
+  }
+
+  .pera {
+    font-size: 20px;
+  }
+
+  .about-right p {
+    font-size: 16px;
+  }
+
+  .mind h2 {
+    font-size: 20px;
+  }
+
+  .model img {
+    width: 100%;
+    max-width: 330px;
+  }
+
+  .main-section1 {
+    width: 100%;
+  }
+}
